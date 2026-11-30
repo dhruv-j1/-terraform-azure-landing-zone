@@ -1,0 +1,15 @@
+subscription_id            = "00000000-0000-0000-0000-000000000000"
+admin_principal_object_id = "00000000-0000-0000-0000-000000000000"
+budget_contact_email      = "you@example.com"
+monthly_budget_amount     = 25
+location                  = "Central India"
+environment               = "dev"
+deploy_demo_vm            = false
+ssh_public_key            = ""
+allowed_location_effect   = "Audit"
+required_tags_effect      = "Audit"
+
+tags = {
+  owner       = "platform-team"
+  cost_center = "portfolio-lab"
+}
